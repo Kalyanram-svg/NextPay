@@ -1,0 +1,11 @@
+# secrets
+.env
+# python
+__pycache__/
+.pytest_cache/
+venv/
+# node
+node_modules/
+dist/
+# e2e artefacts
+e2e/downloads/
