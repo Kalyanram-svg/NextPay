@@ -3,6 +3,7 @@ from datetime import datetime, timedelta, timezone
 import jwt
 
 from app.config import get_settings
+from tests.conftest import register_and_login
 
 
 def test_register_login_me(client):
